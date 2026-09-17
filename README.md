@@ -13,16 +13,33 @@ Python library for ANSI art — create, view, convert, and repair BBS-era artwor
 
 ## Installation
 
+### Command-line tools (recommended)
+
+Install the `bbs-ansi-art` command globally in an isolated environment:
+
+```bash
+uv tool install "bbs-ansi-art[cli]"
+```
+
+For the command with all optional features, including PNG rendering and LLM support:
+
+```bash
+uv tool install "bbs-ansi-art[all]"
+```
+
+### Library
+
+Install the library into your project's environment:
+
 ```bash
 uv pip install bbs-ansi-art
 ```
 
-With optional dependencies:
+Optional library features:
+
 ```bash
-uv pip install bbs-ansi-art[cli]    # Studio and CLI tools
-uv pip install bbs-ansi-art[image]  # PNG rendering (requires Pillow)
-uv pip install bbs-ansi-art[llm]    # LLM generation support
-uv pip install bbs-ansi-art[all]    # Everything
+uv pip install "bbs-ansi-art[image]"  # PNG rendering (requires Pillow)
+uv pip install "bbs-ansi-art[llm]"    # LLM generation support
 ```
 
 ## Quick Start
